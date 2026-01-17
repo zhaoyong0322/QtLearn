@@ -33,11 +33,18 @@ Q_SIGNALS:
     void stopped();
     void triggered(QString value);
 
-public slots:
+//public slots:
+//    void start();
+//    void stop();
+//
+//private slots:
+//    void timeout();
+
+public Q_SLOTS :
     void start();
     void stop();
 
-private slots:
+private Q_SLOT:
     void timeout();
 
 private:
